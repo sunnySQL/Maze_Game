@@ -1,0 +1,27 @@
+Overview:
+Building on our all of our work, we would like to construct an interactive game using models, texture, lighting, and camera movement. To demonstrate all of these ideas, we will be creating a random maze to traverse.
+
+Specifications:
+Construct a random maze with traps, specials, and power ups. Allow the player to move through the maze, bit do not allow clipping through the walls or floor. Track and display the time it takes for a player to clear your maze. This final assignment is intentionally open ended and creativity is encouraged.
+
+Deliverables:
+Submit a single python file and any texture files of any appropriate type to Canvas, including the required specifications.
+The program should display and allow the user to traverse a maze with a size of at least 10x10 cells. 
+Provide a mechanism to move with the W, A, S, and D keys and turn with the mouse.
+Provide a mechanism to start over at the entrance to the maze (reset the time and position with a keypress).
+Provide a way to restart and re-randomize the maze (reset the time and position and regenerate a maze with a keypress).
+Provide walls with collisions to ensure that the user must traverse through the maze and cannot clip through to the finish.
+Include specials, traps, and power-ups in your maze to assist or hinder the player.
+Slow the player in some spots off the main path.
+Reset the payer to the start in some dead end.
+Turn the player 90 degrees when they enter a cell.
+Speed up the player along the main path.
+Launch the player above the wall to have a look at the maze.
+Provide hints about the path (limited charges or on a cooldown?)
+Be creative and come up with interesting options
+Track the players position and elapsed time, and display both in a corner of the screen.
+Notes:
+Be sure to add interesting textures the walls and floor, and potentially the ceiling.
+Include interesting visual effects for the power-ups and traps.
+Ensure smooth collisions for the walls, but allow the user to move in the halls.
+Be sure to sure to start this program early and be creative.
