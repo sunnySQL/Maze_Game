@@ -6,6 +6,15 @@ A first-person 3D maze exploration game built with Python, Pygame, and OpenGL. N
 
 You are trapped in a dark, randomly generated 15x15 maze. Your goal is to find the exit (marked by a glowing green pillar) while avoiding traps and utilizing power-ups to help you navigate. The game features dynamic lighting, textured environments, and various special cells that can either help or hinder your progress.
 
+## Screenshots
+
+### Gameplay
+![Maze Gameplay](pictures/gameplay.png)
+
+### Exit Screen
+![Finish Screen](pictures/finish.png)
+
+
 ## Requirements
 
 ### Python Version
